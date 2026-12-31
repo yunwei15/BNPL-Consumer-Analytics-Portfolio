@@ -40,10 +40,10 @@ The training sample has an overall usage rate of approximately **15.5%**. Financ
 
 | Consumer characteristic | Group comparison | Usage rate |
 | --- | --- | --- |
-| Increased borrowing due to rising prices | Yes (n=1,549) vs No (n=8,798) | **37.7% vs 11.6%** |
-| Emergency expense cash-equivalent payment | No (n=3,606) vs Yes (n=6,741) | **28.0% vs 8.8%** |
-| Financial well-being | Difficult to get by (n=856) vs Living comfortably (n=3,575) | **28.0% vs 6.4%** |
-| Payday loan usage | Yes (n=401) vs No (n=9,946) | **56.6% vs 13.8%** |
+| Increased borrowing due to rising prices | Yes (n=1,549) vs No (n=8,798) | **37.7%&nbsp;vs&nbsp;11.6%** |
+| Emergency expense cash-equivalent payment | No (n=3,606) vs Yes (n=6,741) | **28.0%&nbsp;vs&nbsp;8.8%** |
+| Financial well-being | Difficult to get by (n=856) vs Living comfortably (n=3,575) | **28.0%&nbsp;vs&nbsp;6.4%** |
+| Payday loan usage | Yes (n=401) vs No (n=9,946) | **56.6%&nbsp;vs&nbsp;13.8%** |
 
 ![Observed consumer segment usage rates](results/consumer_segments.png)
 
