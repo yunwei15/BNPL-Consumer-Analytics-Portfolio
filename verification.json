@@ -1,0 +1,302 @@
+{
+  "status": "PASS",
+  "report_chunks_completed": 53,
+  "report_chunks_total": 53,
+  "metrics_compared": 44,
+  "all_reported_test_metrics_match_to_4_decimals": true,
+  "raw_sha256": "c728d566008309c9abd87a026069ee70c2b58e7aef2d5c701884d371101d2a97",
+  "data_summary": {
+    "Source_Rows": 12934,
+    "Source_Columns": 815,
+    "Train": 10347,
+    "Test": 2587,
+    "Predictors": 143,
+    "Linear_Predictors": 312,
+    "Positive_Train": 1603,
+    "Positive_Test": 401
+  },
+  "lasso_selected": 33,
+  "random_forest_grid": 9,
+  "random_forest_best": {
+    "mtry": 12,
+    "min.node.size": 20
+  },
+  "logistic_cv_converged_folds": 10,
+  "environment": "R 4.5.1 on Windows; see results/session-info.txt",
+  "note": "Full final report modeling code reproduced; 12 nonfatal R warnings reported. Windows UTF-8 locale guard and relative data path are packaging adjustments.",
+  "comparisons": [
+    {
+      "model": "Logistic",
+      "metric": "Threshold",
+      "reported": 0.1274,
+      "reproduced": 0.127366376264525
+    },
+    {
+      "model": "Logistic",
+      "metric": "ROC_AUC",
+      "reported": 0.778,
+      "reproduced": 0.778011512846429
+    },
+    {
+      "model": "Logistic",
+      "metric": "PR_AUC",
+      "reported": 0.4076,
+      "reproduced": 0.407637038414258
+    },
+    {
+      "model": "Logistic",
+      "metric": "Accuracy",
+      "reported": 0.6958,
+      "reproduced": 0.695786625434867
+    },
+    {
+      "model": "Logistic",
+      "metric": "Precision",
+      "reported": 0.3014,
+      "reproduced": 0.301440329218107
+    },
+    {
+      "model": "Logistic",
+      "metric": "Recall",
+      "reported": 0.7307,
+      "reproduced": 0.730673316708229
+    },
+    {
+      "model": "Logistic",
+      "metric": "Specificity",
+      "reported": 0.6894,
+      "reproduced": 0.689387008234218
+    },
+    {
+      "model": "Logistic",
+      "metric": "NPV",
+      "reported": 0.9331,
+      "reproduced": 0.93312693498452
+    },
+    {
+      "model": "Logistic",
+      "metric": "Balanced_Acc",
+      "reported": 0.71,
+      "reproduced": 0.710030162471224
+    },
+    {
+      "model": "Logistic",
+      "metric": "Kappa",
+      "reported": 0.2656,
+      "reproduced": 0.265631272753243
+    },
+    {
+      "model": "Logistic",
+      "metric": "Log_Loss",
+      "reported": 0.3699,
+      "reproduced": 0.369902767446065
+    },
+    {
+      "model": "LASSO",
+      "metric": "Threshold",
+      "reported": 0.1547,
+      "reproduced": 0.154677669711597
+    },
+    {
+      "model": "LASSO",
+      "metric": "ROC_AUC",
+      "reported": 0.7756,
+      "reproduced": 0.775642093302882
+    },
+    {
+      "model": "LASSO",
+      "metric": "PR_AUC",
+      "reported": 0.4,
+      "reproduced": 0.399963876432464
+    },
+    {
+      "model": "LASSO",
+      "metric": "Accuracy",
+      "reported": 0.7186,
+      "reproduced": 0.718592964824121
+    },
+    {
+      "model": "LASSO",
+      "metric": "Precision",
+      "reported": 0.3177,
+      "reproduced": 0.317725752508361
+    },
+    {
+      "model": "LASSO",
+      "metric": "Recall",
+      "reported": 0.7107,
+      "reproduced": 0.71072319201995
+    },
+    {
+      "model": "LASSO",
+      "metric": "Specificity",
+      "reported": 0.72,
+      "reproduced": 0.72003659652333
+    },
+    {
+      "model": "LASSO",
+      "metric": "NPV",
+      "reported": 0.9314,
+      "reproduced": 0.931360946745562
+    },
+    {
+      "model": "LASSO",
+      "metric": "Balanced_Acc",
+      "reported": 0.7154,
+      "reproduced": 0.71537989427164
+    },
+    {
+      "model": "LASSO",
+      "metric": "Kappa",
+      "reported": 0.2862,
+      "reproduced": 0.286218245600205
+    },
+    {
+      "model": "LASSO",
+      "metric": "Log_Loss",
+      "reported": 0.3661,
+      "reproduced": 0.366125536858101
+    },
+    {
+      "model": "Decision Tree",
+      "metric": "Threshold",
+      "reported": 0.132,
+      "reproduced": 0.132049053967447
+    },
+    {
+      "model": "Decision Tree",
+      "metric": "ROC_AUC",
+      "reported": 0.6262,
+      "reproduced": 0.626164460760268
+    },
+    {
+      "model": "Decision Tree",
+      "metric": "PR_AUC",
+      "reported": 0.2853,
+      "reproduced": 0.285349931302394
+    },
+    {
+      "model": "Decision Tree",
+      "metric": "Accuracy",
+      "reported": 0.8021,
+      "reproduced": 0.802087359876305
+    },
+    {
+      "model": "Decision Tree",
+      "metric": "Precision",
+      "reported": 0.3588,
+      "reproduced": 0.358778625954199
+    },
+    {
+      "model": "Decision Tree",
+      "metric": "Recall",
+      "reported": 0.3516,
+      "reproduced": 0.351620947630923
+    },
+    {
+      "model": "Decision Tree",
+      "metric": "Specificity",
+      "reported": 0.8847,
+      "reproduced": 0.884720951509607
+    },
+    {
+      "model": "Decision Tree",
+      "metric": "NPV",
+      "reported": 0.8815,
+      "reproduced": 0.881494986326345
+    },
+    {
+      "model": "Decision Tree",
+      "metric": "Balanced_Acc",
+      "reported": 0.6182,
+      "reproduced": 0.618170949570265
+    },
+    {
+      "model": "Decision Tree",
+      "metric": "Kappa",
+      "reported": 0.2383,
+      "reproduced": 0.238282768567571
+    },
+    {
+      "model": "Decision Tree",
+      "metric": "Log_Loss",
+      "reported": 0.4141,
+      "reproduced": 0.414078946593879
+    },
+    {
+      "model": "Random Forest",
+      "metric": "Threshold",
+      "reported": 0.1899,
+      "reproduced": 0.189935767800861
+    },
+    {
+      "model": "Random Forest",
+      "metric": "ROC_AUC",
+      "reported": 0.7817,
+      "reproduced": 0.781698544124592
+    },
+    {
+      "model": "Random Forest",
+      "metric": "PR_AUC",
+      "reported": 0.4209,
+      "reproduced": 0.420907645498492
+    },
+    {
+      "model": "Random Forest",
+      "metric": "Accuracy",
+      "reported": 0.712,
+      "reproduced": 0.712021646695014
+    },
+    {
+      "model": "Random Forest",
+      "metric": "Precision",
+      "reported": 0.3118,
+      "reproduced": 0.311816192560175
+    },
+    {
+      "model": "Random Forest",
+      "metric": "Recall",
+      "reported": 0.7107,
+      "reproduced": 0.71072319201995
+    },
+    {
+      "model": "Random Forest",
+      "metric": "Specificity",
+      "reported": 0.7123,
+      "reproduced": 0.712259835315645
+    },
+    {
+      "model": "Random Forest",
+      "metric": "NPV",
+      "reported": 0.9307,
+      "reproduced": 0.930663478780633
+    },
+    {
+      "model": "Random Forest",
+      "metric": "Balanced_Acc",
+      "reported": 0.7115,
+      "reproduced": 0.711491513667798
+    },
+    {
+      "model": "Random Forest",
+      "metric": "Kappa",
+      "reported": 0.2779,
+      "reproduced": 0.27785544257004
+    },
+    {
+      "model": "Random Forest",
+      "metric": "Log_Loss",
+      "reported": 0.362,
+      "reproduced": 0.361997040565644
+    }
+  ],
+  "consumer_business_analysis": {
+    "status": "PASS",
+    "training_respondents": 10347,
+    "training_BNPL_users": 1603,
+    "segment_dimensions": 6,
+    "segment_rows": 19,
+    "threshold_confusion_counts_verified": 4,
+    "statement": "Descriptive aggregate usage rates only; no respondent-level exports or individual targeting."
+  }
+}

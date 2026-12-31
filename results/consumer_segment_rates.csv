@@ -1,0 +1,20 @@
+"Dimension","Variable","Segment","Count","BNPL_Users","Usage_Rate"
+"Increased borrowing","INF3_d","No",8798,1019,0.115821777676745
+"Increased borrowing","INF3_d","Yes",1549,584,0.377017430600387
+"Emergency expense payment","pay_casheqv","No",3606,1009,0.279811425402108
+"Emergency expense payment","pay_casheqv","Yes",6741,594,0.0881174899866489
+"Credit approval confidence","A6","Don't know",524,79,0.150763358778626
+"Credit approval confidence","A6","Not confident",1355,435,0.321033210332103
+"Credit approval confidence","A6","Somewhat confident",1873,481,0.256807261078484
+"Credit approval confidence","A6","Very confident",6595,608,0.0921910538286581
+"Payday loan usage","BK2_c","No",9946,1376,0.138347074200684
+"Payday loan usage","BK2_c","Yes",401,227,0.566084788029925
+"Financial well-being","B2","Doing okay",4020,620,0.154228855721393
+"Financial well-being","B2","Finding it difficult to get by",856,240,0.280373831775701
+"Financial well-being","B2","Just getting by",1896,513,0.270569620253165
+"Financial well-being","B2","Living comfortably",3575,230,0.0643356643356643
+"Age group","Age_Group","18-29",1667,374,0.224355128974205
+"Age group","Age_Group","30-39",1413,286,0.202406227883935
+"Age group","Age_Group","40-49",1684,336,0.199524940617577
+"Age group","Age_Group","50-59",1657,260,0.156910078455039
+"Age group","Age_Group","60+",3926,347,0.0883851248089659

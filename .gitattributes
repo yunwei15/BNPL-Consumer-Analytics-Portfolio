@@ -1,0 +1,2 @@
+# Preserve exact public-use CSV bytes for the published SHA-256.
+/data/public2025.csv -text

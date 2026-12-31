@@ -1,0 +1,19 @@
+# Local R and Quarto state
+.Rhistory
+.RData
+.Rproj.user/
+.quarto/
+*_files/
+analysis.html
+analysis.pdf
+analysis_cache/
+run-log.txt
+Rplots.pdf
+*.rds
+*.RDS
+*.rda
+*.rproj
+.DS_Store
+.env
+
+consumer-insights-run.log
